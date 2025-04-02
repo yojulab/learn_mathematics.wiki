@@ -31,6 +31,5 @@ AI 시대에서 수학적 사고력과 이해는 더욱 중요해질 것으로 �
 
 ## 참고 자료
 
-- [The Mathematics of AI](https://www.mathsofai.org/)
 - [MIT OpenCourseWare: Mathematics for Computer Science](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2010/)
 - Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*. MIT Press. [https://www.deeplearningbook.org/](https://www.deeplearningbook.org/) 
